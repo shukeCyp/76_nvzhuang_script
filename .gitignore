@@ -1,0 +1,46 @@
+# ============== 操作系统与编辑器 ==============
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器设置
+.vscode/
+.idea/
+
+# ============== Python ==============
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# 打包与构建产物
+build/
+dist/
+*.egg-info/
+
+# 测试与类型检查缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============== 环境与密钥 ==============
+venv/
+.env
+.env.*
+
+# ============== 日志与数据库 ==============
+logs/
+*.log
+data/*.db
+src/data/*.db
+
+# ============== 运行生成的文件/目录 ==============
+downloads/
+image_downloads/
+success_video/
+tmp/
+
+# Playwright 缓存（如使用）
+playwright/.cache/
+
